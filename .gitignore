@@ -1,0 +1,12 @@
+.DS_Store
+*.xcuserstate
+xcuserdata/
+__pycache__/
+*.pyc
+*.part
+scripts/*.log
+scripts/data/.wiktionary.lock
+scripts/data/wiktionary-cache.jsonl
+scripts/data/kaikki-english.jsonl.gz
+scripts/data/kaikki-test.bin
+scripts/data/chunk-test.bin

@@ -1,0 +1,4354 @@
+[
+  {
+    "english": "algorithm",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "api",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "backend",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "bandwidth",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "browser",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "cache",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "cloud",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "compiler",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "cybersecurity",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "database",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dataset",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "debugging",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "deploy",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "encryption",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "firewall",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "frontend",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "framework",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "github",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "hardware",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "infrastructure",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "interface",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "kubernetes",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "latency",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "machine",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "malware",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "microservice",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "middleware",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "model",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "module",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "monitoring",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "pipeline",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "plugin",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "prompt",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "protocol",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "proxy",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "query",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "repository",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "runtime",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "sandbox",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "server",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "snippet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "software",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "stack",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "subnet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "syntax",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "template",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "terminal",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "token",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "toolchain",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "uptime",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "variable",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "versioning",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "virtualization",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "webhook",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "workflow",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "workspace",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "abstraction",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "accelerator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "accessibility",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "adapter",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "aggregator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "allocator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "analytics",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "annotation",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "anonymizer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "antivirus",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "applet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "archive",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "array",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "artifact",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "assembler",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "assertion",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "attribute",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "authentication",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "authorization",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "autocomplete",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "automation",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "autoscaling",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "avatar",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "backdoor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "backlog",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "backup",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "balancer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "batch",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "benchmark",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "binary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "biometrics",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "bitmap",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "blockchain",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "blueprint",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "bootloader",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "botnet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "branch",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "broker",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "buffer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "bugfix",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "build",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "bytecode",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "cacheline",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "calibration",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "callback",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "capacitor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "caption",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "certificate",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "changelog",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "checksum",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "chipset",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "classpath",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "clickstream",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "clipboard",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "clockspeed",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "cluster",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "codec",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "codex",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "coefficient",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "commit",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "compilation",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "component",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "compression",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "compute",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "concurrency",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "configuration",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "connector",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "console",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "constant",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "constructor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "container",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "context",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "cookie",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "core",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "coroutine",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "counter",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "credential",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "cursor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "daemon",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dashboard",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "datacenter",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dataframe",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "datatype",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "debugger",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "decoding",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "decompiler",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "decryption",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "default",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "delegate",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dependency",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "deployment",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "descriptor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "desktop",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "detector",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "devops",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "diagram",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dictionary",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "diff",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "digitizer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "directory",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "disassembler",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dispatcher",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dockerfile",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "document",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "domain",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "download",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "driver",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dropdown",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "dump",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "emulator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "encoder",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "endpoint",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "engine",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "enumeration",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "environment",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "epoch",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "error",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "ethernet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "event",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "exception",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "executor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "exploit",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "export",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "expression",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "extension",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "extractor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "factory",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "fallback",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "feature",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "fiber",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "field",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "filesystem",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "filter",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "firmware",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "flag",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "flask",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "formatter",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "fragment",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "function",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "gateway",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "generator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "gesture",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "gigabyte",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "git",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "gpu",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "gradient",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "grammar",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "graph",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "grid",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "handler",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "hash",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "header",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "heap",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "helper",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "heuristic",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "histogram",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "hostname",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "hyperlink",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "icon",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "identifier",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "image",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "import",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "index",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "indicator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "inference",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "infinity",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "initializer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "injector",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "input",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "instance",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "instruction",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "integer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "integration",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "interceptor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "internet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "interpreter",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "interrupt",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "iterator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "javascript",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "job",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "json",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "jumper",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "kernel",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "keychain",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "keylogger",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "keystore",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "keyword",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "label",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "lambda",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "layer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "layout",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "lexer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "library",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "license",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "linker",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "linux",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "loader",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "localhost",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "logger",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "logic",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "loop",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "macro",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "mainframe",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "manifest",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "mapper",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "markdown",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "matrix",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "megabyte",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "memory",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "merge",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "metadata",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "microchip",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "migration",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "miner",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "mirror",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "mock",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "modem",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "monitor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "motherboard",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "multithreading",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "namespace",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "nanosecond",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "navigator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "network",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "neuron",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "node",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "notification",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "null",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "object",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "octet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "opcode",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "optimizer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "option",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "output",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "overflow",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "package",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "packet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "parameter",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "parser",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "partition",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "patch",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "payload",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "performance",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "peripheral",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "permission",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "persistence",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "phishing",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "pixel",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "platform",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "pointer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "polling",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "polyfill",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "pool",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "port",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "postfix",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "pragma",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "prefix",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "preprocessor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "printer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "priority",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "process",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "processor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "profile",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "program",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "project",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "property",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "prototype",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "provider",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "pull",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "push",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "python",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "quantizer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "queue",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "quota",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "rack",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "radix",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "ram",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "randomizer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "ransomware",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "react",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "reader",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "reboot",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "record",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "recursion",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "redirect",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "redis",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "refactor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "regex",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "registry",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "renderer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "replica",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "request",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "resolver",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "resource",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "response",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "restore",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "retry",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "return",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "revision",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "robot",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "rollback",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "rom",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "router",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "routine",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "rpc",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "scanner",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "scheduler",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "schema",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "scope",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "screenshot",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "script",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "sdk",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "search",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "section",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "security",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "seed",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "segment",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "selector",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "semver",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "sensor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "sequence",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "serializer",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "service",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "session",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "shader",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "shard",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "shell",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "shortcut",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "shutdown",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "sidebar",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "signal",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "signature",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "simulator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "socket",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "source",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "spam",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "specification",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "speedtest",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "spyware",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "sql",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "ssh",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "ssl",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "staging",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "startup",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "statement",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "static",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "status",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "stdout",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "storage",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "stream",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "string",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "stylesheet",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "subroutine",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "subscription",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "substring",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "sudo",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "suite",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "supervisor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "switch",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "symbol",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "sync",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "system",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "table",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tag",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tarball",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "task",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tcp",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "telemetry",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tensor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "test",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "testcase",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tester",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "thread",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "throughput",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "thumbnail",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "timeout",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "timestamp",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tls",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tooltip",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "topology",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "torrent",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "trace",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tracker",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "traffic",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "transaction",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "transform",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "transistor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "translator",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tree",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "trigger",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "troubleshooting",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tuple",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "tutorial",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "typescript",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "udp",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "ui",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "uml",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "unicode",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "unittest",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "update",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "upgrade",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "upload",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "url",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "username",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "utility",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "validation",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "vector",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "vendor",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "version",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "virus",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "vm",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "vpn",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "vulnerability",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "webapp",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "webpage",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "website",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "widget",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "wifi",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "window",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "wireframe",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "workload",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "wrapper",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "xml",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "yaml",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "zero",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "zip",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "zone",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "zoom",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "asynchronous",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "concurrent",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "containerized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "deprecated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "distributed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "encrypted",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "granular",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "iterative",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "modular",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "optimized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "resilient",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "scalable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "semantic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "stateless",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "automated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "cloud-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "cross-platform",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "data-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "open-source",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "real-time",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "recursive",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "relational",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "responsive",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "robust",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "scriptable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "serverless",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "thread-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "versioned",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "wireless",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "zero-downtime",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "atomic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "binary",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "cached",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "compiled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "configurable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "connected",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "declarative",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "deterministic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "dynamic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "event-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "fault-tolerant",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "functional",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "generic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "high-availability",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "immutable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "indexed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "inline",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "integrated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "interactive",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "interoperable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "latency-sensitive",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "load-balanced",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "logged",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "low-latency",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "machine-readable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "managed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "mapped",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "multithreaded",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "networked",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "normalized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "object-oriented",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "offline",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "online",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "parallel",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "parameterized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "persistent",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "pipelined",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "portable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "predictive",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "procedural",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "programmable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "provisioned",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "queryable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "reactive",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "readable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "redundant",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "replicated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "RESTful",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sandboxed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "scheduled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "searchable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "serialized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sharded",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "signed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "stack-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "stateful",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "streamed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "structured",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "synchronous",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "tagged",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "testable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "tokenized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "typed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "uncompiled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "unencrypted",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "unified",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "validated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "vectorized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "virtual",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "web-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "well-documented",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "computable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "connectable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "container-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "context-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "credential-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "cryptographic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "customizable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "decentralized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "deployable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "diagnosable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "discoverable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "dockerized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "document-oriented",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "domain-specific",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "edge-enabled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "elastic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "embeddable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "emulated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "encapsulated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "endpoint-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "energy-efficient",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "enterprise-grade",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "ephemeral",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "extensible",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "extractable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "fail-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "federated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "filterable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "firmware-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "flat-file",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "fluent",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "forward-compatible",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "fragment-free",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "framework-agnostic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "frontend-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "full-stack",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "globally-unique",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "gpu-accelerated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "graph-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "grep-friendly",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "hackable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "hardware-accelerated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "headless",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "heap-allocated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "heuristic-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "hierarchical",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "highly-available",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "host-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "http-only",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "human-readable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "hypervisor-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "idempotent",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "image-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "immutable-stack",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "importable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "indexable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "inference-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "infrastructure-as-code",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "injectable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "input-validated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "inspectable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "instrumented",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "inter-process",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "iot-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "ip-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "json-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "jwt-secured",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "kernel-mode",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "key-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "kubernetes-native",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "latency-optimized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "layer-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "legacy-compatible",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "linkable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "locally-hosted",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "log-friendly",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "loosely-coupled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "lossless",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "lossy",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "low-code",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "low-memory",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "machine-learning-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "manifest-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "memory-mapped",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "message-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "metadata-rich",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "metric-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "microservice-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "middleware-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "mobile-first",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "modularized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "monitorable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "multi-cloud",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "multi-tenant",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "mutex-protected",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "name-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "namespace-scoped",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "native-code",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "network-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "neural-network-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "no-code",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "node-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "non-blocking",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "non-volatile",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "normalized-form",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "observable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "offline-capable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "on-premise",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "open-api-compliant",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "operator-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "orchestrated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "os-level",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "output-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "overlay-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "packet-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "pageable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "parallelizable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "parseable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "password-protected",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "patchable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "peer-to-peer",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "performance-tuned",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "permission-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "persistent-volume",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "pipeline-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "platform-agnostic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "plugin-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "policy-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "polyglot",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "portable-code",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "post-quantum",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "power-efficient",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "precision-tuned",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "predictable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "prefetchable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "privacy-preserving",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "process-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "production-grade",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "profile-guided",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "protobuf-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "pull-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "push-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "pythonic",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "query-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "queue-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "rack-mounted",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "rate-limited",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "reactive-stream",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "read-only",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "read-write-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "record-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "recoverable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "redistributable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "refactored",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "regex-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "region-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "registry-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "relational-db",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "remote-access",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "render-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "replica-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "request-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "resource-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "rest-compliant",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "retryable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "reverse-proxy-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "revision-controlled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "role-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "rollback-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "rootless",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "route-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "rpc-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "rule-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "runtime-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "rust-compatible",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "saas-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sandbox-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "schema-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "script-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sdk-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "search-indexed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "secret-managed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "section-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "secure-by-default",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "self-hosted",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "self-healing",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "semver-compliant",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sensor-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sequential",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "server-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "service-mesh",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "session-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "shardable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "shell-scriptable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sidecar-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "signal-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "signed-url",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "single-page",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "snapshot-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "socket-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "software-defined",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "source-controlled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sparse-specification",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sql-injection-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "ssl-terminated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "stack-overflow-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "stage-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "standalone",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "state-machine",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "static-typed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "storage-optimized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "stream-processing",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "string-typed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "strongly-typed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "subnet-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sudo-free",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "supervisor-managed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "swarm-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "switchable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "symlink-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sync-capable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "syntax-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "system-call-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "table-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "tag-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "tarball-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "task-scheduled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "tcp/ip-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "telemetry-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "template-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "tensor-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "terminal-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "test-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "text-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "thread-local",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "throughput-optimized",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "time-series",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "tls-enabled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "token-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "toolchain-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "touch-enabled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "traceable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "transaction-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "transit-gateway",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "transit-safe",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "trie-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "trigger-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "trusted-execution",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "tunnel-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "typed-api",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "ui-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "ultra-low-latency",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "unauthenticated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "undoable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "unified-logging",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "unix-compatible",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "unpatched",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "until-success",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "upgradeable",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "upload-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "uptime-monitored",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "url-encoded",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "usb-connected",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "user-authenticated",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "uuid-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "validated-input",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "variable-length",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "vector-database",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "vendor-neutral",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "version-controlled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "vertically-scaled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "video-ready",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "virtual-network",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "vlan-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "vm-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "vpc-enabled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "vulnerability-scanned",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "wasm-compatible",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "web-assembly",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "web-scale",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "webhook-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "websocket-enabled",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "well-architected",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "well-tested",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "wide-column",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "wifi-connected",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "windows-compatible",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "wire-compatible",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "workload-aware",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "write-once",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "xml-based",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "yaml-driven",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "zero-config",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "zero-trust",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "zip-compressed",
+    "partOfSpeech": "adjective"
+  },
+  {
+    "english": "authenticate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "automate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "benchmark",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "compile",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "configure",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "containerize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "debug",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "decrypt",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "deploy",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "encrypt",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "fork",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "iterate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "merge",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "migrate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "optimize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "provision",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "refactor",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "replicate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "rollback",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "scale",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "script",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "serialize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "snapshot",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "ssh",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stream",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sync",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tokenize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "virtualize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "abstract",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "allocate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "annotate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "archive",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "assert",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "authorize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "backpropagate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "bootstrap",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "broadcast",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "buffer",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "cache",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "calibrate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "clone",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "commit",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "compress",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "compute",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "concatenate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "convert",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "copy",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "decode",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "decompile",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "deduplicate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "defragment",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "delegate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "delete",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "deserialize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "diff",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dispatch",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dockerize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "download",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dump",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "emulate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "encode",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "execute",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "export",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "extract",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "fetch",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "filter",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "flush",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "format",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "grep",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hash",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "import",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "index",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "initialize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "inject",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "install",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instantiate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "integrate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "intercept",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "interrupt",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "invoke",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "link",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "load",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "log",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "login",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "map",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "marshal",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "memoize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "minify",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "mock",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "monitor",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "mount",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "mutate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "namespace",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "normalize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "orchestrate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "overload",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "override",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "package",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "parse",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "patch",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "ping",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "poll",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "populate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "post",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "preprocess",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "profile",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "prompt",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "propagate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "publish",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "push",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "quantize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "query",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "queue",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "randomize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reboot",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "recompile",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "redirect",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "refresh",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "register",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "render",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "replace",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reset",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "resolve",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "restart",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "restore",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "retrain",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "retry",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reverse",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "revoke",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "route",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sanitize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "save",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "scan",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "schedule",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "scope",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "scroll",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "search",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "seed",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "select",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "serve",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shard",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shutdown",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sign",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "simulate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sort",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spawn",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stack",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stage",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "standardize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "startup",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "strip",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "submit",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "subscribe",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "supervise",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "suspend",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "swap",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tag",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "test",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "throttle",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "trace",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "train",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "transpile",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "trigger",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "truncate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tunnel",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "typecheck",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "uninstall",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "unpack",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "update",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "upgrade",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "upload",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "validate",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "vectorize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "verify",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "version",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "visualize",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "watch",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wire",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument0",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument1",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument2",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument3",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument4",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument5",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument6",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument7",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument8",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument9",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument10",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument11",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument12",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument13",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument14",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument15",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument16",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument17",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument18",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument19",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument20",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument21",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument22",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument23",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument24",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument25",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument26",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument27",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument28",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "instrument29",
+    "partOfSpeech": "verb"
+  }
+]
